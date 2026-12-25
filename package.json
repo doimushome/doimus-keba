@@ -1,0 +1,34 @@
+{
+  "name": "doimus-keba",
+  "version": "0.1.0",
+  "description": "Doimus plugin for Keba KeContact P20/P30 EV chargers over the local UDP interface",
+  "license": "MIT",
+  "author": "Matteo Crippa",
+  "main": "index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/doimushome/doimus-keba.git"
+  },
+  "bugs": "https://github.com/doimushome/doimus-keba/issues",
+  "homepage": "https://github.com/doimushome/doimus-keba#readme",
+  "keywords": [
+    "doimus",
+    "plugin",
+    "keba",
+    "kecontact",
+    "ev",
+    "charger",
+    "wallbox"
+  ],
+  "doimus": {
+    "type": "native",
+    "test_action": "testConfig"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {}
+}

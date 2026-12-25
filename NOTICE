@@ -1,0 +1,18 @@
+doimus-keba is an independent implementation for the Doimus native plugin API of
+the Keba KeContact P20/P30 local UDP Smart Home Interface. The implementation was
+written against the vendor's UDP protocol documentation (commands and JSON
+report fields, which are facts about the device).
+
+Protocol references:
+- Home Assistant keba integration (Apache-2.0) — https://github.com/home-assistant/core/tree/dev/homeassistant/components/keba
+  Copyright (c) Home Assistant contributors
+  Referred to the Home Assistant integration for the UDP command set and state model; independent reimplementation for the Doimus plugin API. No upstream code included.
+- keba-kecontact (MIT) — https://github.com/dannerph/keba-kecontact
+  Copyright (c) dannerph contributors
+  Referred to keba-kecontact for the report field names and unit conversions; independent reimplementation for the Doimus plugin API. No upstream code included.
+
+Vendor protocol documentation: https://www.keba.com/
+
+The Doimus plugin API replaces Home Assistant's config flow and entities;
+polling, state mapping and the UI descriptor were written for Node.js and the
+Doimus hub.

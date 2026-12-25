@@ -1,0 +1,34 @@
+{
+  "schema": {
+    "type": "object",
+    "properties": {
+      "ip": {
+        "type": "string",
+        "title": "Charging station IP address",
+        "placeholder": "192.168.1.60",
+        "description": "LAN address of the Keba KeContact charging station. Find it in your router's device list."
+      },
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "default": "Keba Charging Station"
+      },
+      "rfid": {
+        "type": "string",
+        "title": "RFID tag for authorize / deauthorize",
+        "default": "00845500",
+        "advanced": true,
+        "description": "8-byte hex tag sent as a simulated card by the authorize/deauthorize commands."
+      },
+      "pollInterval": {
+        "type": "integer",
+        "title": "Poll interval (seconds)",
+        "default": 5,
+        "minimum": 5,
+        "maximum": 300,
+        "advanced": true,
+        "description": "How often to request report 2 and report 3 from the charging station."
+      }
+    }
+  }
+}
