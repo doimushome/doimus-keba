@@ -1,6 +1,6 @@
 {
   "name": "doimus-keba",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Doimus plugin for Keba KeContact P20/P30 EV chargers over the local UDP interface",
   "license": "MIT",
   "author": "Matteo Crippa",
